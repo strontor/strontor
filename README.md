@@ -1,90 +1,115 @@
+<div align="center">
 
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · strontor</sub></p>
+<h1>SHIVANSH</h1>
+<h2>Backend or systems engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Building at STEALTH</sub></p>
+<p><a href="https://github.com/strontor">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/137234637?u=1d2ca3a0e668714d28991f6386390d7b4c33b4a3&amp;v=4" width="180" alt="SHIVANSH GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-<h1 align="center">Hey there, I'm Shivansh S. Maurya</h1>
-<h3 align="center">🚀 Full Stack Developer | ⚙️ System Design Enthusiast | 💡 Creative Technologist</h3>
+<h2>What teams can evaluate quickly</h2>
 
-<p align="center">
-  🌍 Turning ideas into scalable systems & beautiful interfaces <br/>
-  🤝 Open to collaborations on impactful web & AI-driven projects <br/>
-  ✉️ Reach me at <a href="mailto:7system404@gmail.com">7system404@gmail.com</a>
-</p>
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Backend or systems engineer · Kotlin · Java · Python</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>7 repositories · 7 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>74 contributions · 31 active days</p></td>
+</tr>
+</table>
 
----
+<p><sub>Building useful software and sharing the work in public.</sub></p>
 
-## 🌐 Connect with Me
-<p align="center">
-  <a href="https://linkedin.com/in/shivansh-singh-maurya" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:7system404@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+<h2>Proof at a glance</h2>
 
----
-
-## 💻 Tech Arsenal
-
-### 🧠 Languages & Core
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
-
-### ⚙️ Tools & Platforms
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000.svg?style=for-the-badge&logo=oracle&logoColor=white)
-
-### 🎨 Design & Creative Tools
-![Adobe Photoshop](https://img.shields.io/badge/Photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe-photoshop&logoColor=white)
-![Adobe Illustrator](https://img.shields.io/badge/Illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe-illustrator&logoColor=white)
-![Premiere Pro](https://img.shields.io/badge/Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=adobe-premiere-pro&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=canva&logoColor=white)
-![GIMP](https://img.shields.io/badge/GIMP-657D8B.svg?style=for-the-badge&logo=gimp&logoColor=white)
-
----
-
-## 📊 GitHub Analytics
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>7</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>7</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>74</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>5</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=strontor&theme=transparent&hide_border=false&show_icons=true&count_private=false" height="165"/>
-  <img src="https://nirzak-streak-stats.vercel.app/?user=strontor&theme=transparent&hide_border=false" height="165"/>
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=strontor"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=strontor&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F137234637%3Fu%3D1d2ca3a0e668714d28991f6386390d7b4c33b4a3%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=strontor&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F137234637%3Fu%3D1d2ca3a0e668714d28991f6386390d7b4c33b4a3%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="SHIVANSH GitHub proof metrics" />
+</picture></a>
 </p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=strontor&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F137234637%3Fu%3D1d2ca3a0e668714d28991f6386390d7b4c33b4a3%26v%3D4&repos=strontor%2FStarvis%2Cstrontor%2Fdexusbank%2Cstrontor%2FSafalya_V2%2Cstrontor%2Fstrontor&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=strontor&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F137234637%3Fu%3D1d2ca3a0e668714d28991f6386390d7b4c33b4a3%26v%3D4&repos=strontor%2FStarvis%2Cstrontor%2Fdexusbank%2Cstrontor%2FSafalya_V2%2Cstrontor%2Fstrontor&v=recruiter-projects-1&mode=dark" width="100%" alt="SHIVANSH selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/strontor/Starvis">Starvis</a></h3>
+<p>A selected public project.</p>
+<p><sub>Python · ⭐ 2 · 🍴 0</sub></p>
+<p><a href="https://github.com/strontor/Starvis">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/strontor/dexusbank">dexusbank</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/strontor/Safalya_V2">Safalya_V2</a></h3><p>An Android app for E-Contract</p><p><sub>Kotlin · ⭐ 1</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/strontor/strontor">strontor</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 1</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=strontor&theme=transparent&hide_border=false&layout=compact" height="160"/>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=strontor&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F137234637%3Fu%3D1d2ca3a0e668714d28991f6386390d7b4c33b4a3%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=strontor&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F137234637%3Fu%3D1d2ca3a0e668714d28991f6386390d7b4c33b4a3%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="SHIVANSH technology stack" />
+</picture>
 </p>
 
----
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Kotlin</strong><br /><sub>69% of public code</sub></td>
+<td width="20%" align="center"><strong>Java</strong><br /><sub>15% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>8% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>6% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>3% of public code</sub></td>
+</tr>
+</table>
 
-## ✍️ Dev Quote of the Day
+<h2>Consistency signal</h2>
+
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=strontor&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F137234637%3Fu%3D1d2ca3a0e668714d28991f6386390d7b4c33b4a3%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=strontor&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F137234637%3Fu%3D1d2ca3a0e668714d28991f6386390d7b4c33b4a3%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="SHIVANSH contribution activity" />
+</picture>
 </p>
 
----
+<hr />
 
-## 🧱 Top Contributed Repositories
-<p align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=strontor&limit=5&theme=dark&combine_all_yearly_contributions=true" />
-</p>
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/strontor">GitHub</a></td>
+</tr>
+</table>
 
----
-
-## ☕ Support My Work
-<p align="center">
-  <a href="https://buymeacoffee.com/strontor" target="_blank">
-    <img src="https://img.shields.io/badge/Buy%20Me%20A%20Coffee-ffdd00?style=for-the-badge&logo=buymeacoffee&logoColor=black" />
-  </a>
-</p>
-
----
-
-<!-- Proudly crafted with ❤️ by Shivansh -->
+<p align="center"><sub>SHIVANSH · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=strontor">GitSkins</a></sub></p>
